@@ -1,0 +1,42 @@
+[
+    {
+        "headline": "I can't wait to go to the dentist tomorrow!",
+        "is_sarcastic": 1
+    },
+    {
+        "headline": "Oh great, another rainy day!",
+        "is_sarcastic": 1
+    },
+    {
+        "headline": "I love waiting in long lines at the DMV.",
+        "is_sarcastic": 1
+    },
+    {
+        "headline": "This is the best day of my life!",
+        "is_sarcastic": 0
+    },
+    {
+        "headline": "I really enjoy getting stuck in traffic.",
+        "is_sarcastic": 1
+    },
+    {
+        "headline": "Nothing like a good cup of coffee in the morning.",
+        "is_sarcastic": 0
+    },
+    {
+        "headline": "I absolutely adore doing my taxes.",
+        "is_sarcastic": 1
+    },
+    {
+        "headline": "What a beautiful day to be outside!",
+        "is_sarcastic": 0
+    },
+    {
+        "headline": "I just love when my computer crashes.",
+        "is_sarcastic": 1
+    },
+    {
+        "headline": "This is exactly what I wanted for my birthday.",
+        "is_sarcastic": 1
+    }
+]
